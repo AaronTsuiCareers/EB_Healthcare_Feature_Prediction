@@ -214,24 +214,6 @@ for production readiness and monitoring through Prometheus.
 
 ---
 
-## Results
-
-### Model Performance
-
-| Metric | Value |
-|---|---:|
-| MAE | 72,169.83 |
-| RMSE | 211,134.73 |
-| R² Score | 0.5083 |
-
-### Interpretation
-
-- The model explains approximately **50.8%** of the variance in hospital total charges
-- Performance is reasonable given the complexity and variability of healthcare billing
-- Additional feature engineering and richer numeric variables could further improve accuracy
-
----
-
 ## Production Workflow
 
 Training Notebook
